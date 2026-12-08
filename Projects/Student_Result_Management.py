@@ -1,8 +1,12 @@
 print("Student Marksheet")
 student_name = input("Enter The Name of Student : ")
-print(f"Name : {student_name}")
-student_roll_no = input("Enter The Roll Number of Student : ")
-print(f"Roll Number : {student_roll_no}")
+
+if not student_name.isalpha():
+    print("Invalid Student Name")
+else:
+    print(f"Name : {student_name}")
+    student_roll_no = input("Enter The Roll Number of Student : ")
+    print(f"Roll Number : {student_roll_no}")
 
 
 marks= []
